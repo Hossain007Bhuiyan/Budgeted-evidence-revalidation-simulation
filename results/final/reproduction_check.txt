@@ -1,0 +1,1 @@
+All 205,650 recorded rows in the initial eight suites reproduced exactly for every non-timing field. The additional complexity suite contains 2,400 evaluations. Timing fields excluded: scheduler_ns, elapsed_ns, exact_planning_ns.

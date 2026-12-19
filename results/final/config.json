@@ -1,0 +1,36 @@
+{
+  "profile": "full",
+  "suite": "all",
+  "instances": 100,
+  "seed": 20261215,
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "rows": 208050,
+  "counts": {
+    "density": 66000,
+    "metadata": 9000,
+    "budget": 43200,
+    "dag": 7200,
+    "revalidation": 16200,
+    "exact": 57600,
+    "scalability": 750,
+    "robustness": 5700,
+    "complexity": 2400
+  },
+  "note": "Synthetic results; balanced class-conditional design for density/budget/DAG/metadata/scaling. Independent policy seeds, not raw row count. Exact enumerates all states with documented prior weights.",
+  "execution_note": "Eight suites executed together twice; complexity executed separately using same seed and appended in --suite all order. Non-timing fields of first eight suites exactly reproduced.",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8",
+    "pytest": "9.0.2"
+  },
+  "sha256_sources": {
+    "baselines.py": "553ad706f267de22c35406aae62c0e697991247c016b972473eeef0ed762897e",
+    "analysis.py": "eb143963b94b48bc8244be27cbcc65734fab1788fce7f76fd2cf9d1fe33496ee",
+    "experiments.py": "00e23225eb09c7e1785b1c70c0f21f25ff3af0b367a4b24f0a2513390f33162a",
+    "guardrail.py": "ff7f6e61cbc9916f7b8b938852999b1d5308ad1bdbca4fa97fa40fec15c31089",
+    "generator.py": "12ee715a108adbd7bc0ad72cae1367f7b481458d6a74a249a39d1d0ece19f4dd",
+    "tests/test_guardrail.py": "d7305da2050bedc7a0d5bf6897c86e2fe905913e944d85f4bff7a47ee1b277e0"
+  }
+}
