@@ -71,6 +71,21 @@ The full run can take a long time. The recorded results are already in `results/
 
 Fig. 2 in the paper is drawn from these CSV files in a different layout from the plots in this folder. The confidence intervals for the held-out budget results were computed separately from `raw.csv` with 4,000 bootstrap resamples over the 80 held-out seeds.
 
+## Method names
+
+| Name in the paper | Name in the files |
+|---|---|
+| Proposed / Unified | `proposed` / `unified` |
+| SAPL-inspired | `cost-strata-relevance` |
+| Incremental SAPL-inspired | `incremental-cost-strata` |
+| EC² + relevance | `EC2-relevance` |
+| Incremental EC² | `incremental-EC2` |
+| Misspecified EC² | `EC2-wrong-prior` |
+| Correct-prior EC² | `EC2-correct-prior` |
+| Fixed order, fresh | `full-fixed` |
+| Exhaustive (Table 2 / Table 3) | `exhaustive` / `full-exhaustive` |
+| Exact-E / Exact-MM | `exact-expected` / `exact-minimax` |
+
 ## Reproducibility
 
 - Seed: 20261215
